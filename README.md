@@ -11,4 +11,4 @@ The department workspace brings student project deployment, certificates, and th
 | ZIP upload staging (private, access required) | [omkarghugeinv/innovation-zip-staging](https://github.com/omkarghugeinv/innovation-zip-staging) |
 | Certificate automation | [pranavsurya9370-ux/college_workspace.git](https://github.com/pranavsurya9370-ux/college_workspace.git) |
 | Code pipeline | [SejalPatil111/code-clan](https://github.com/SejalPatil111/code-clan) |
-| ML Anylisis | [jay192005/categorization_messaage](https://github.com/jay192005/categorization_messaage) |
+| ML Anylisis | [jay192005/NoticeFlow](https://github.com/jay192005/NoticeFlow) |
